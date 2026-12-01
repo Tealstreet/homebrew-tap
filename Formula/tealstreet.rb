@@ -4,26 +4,26 @@
 class Tealstreet < Formula
   desc "Trade crypto from your terminal - Tealstreet CLI"
   homepage "https://tealstreet.io"
-  version "0.10.24"
+  version "0.10.25"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Tealstreet/cli/releases/download/v#{version}/tealstreet-darwin-arm64"
-      sha256 "5b7461eda56078dd7f3c6f658d51dc046a7a5caea44679067638ce0be5167376"
+      sha256 "740b4614118695e9f01bbda60322f233bb237795229c5d59300dd5c847358294"
     else
       url "https://github.com/Tealstreet/cli/releases/download/v#{version}/tealstreet-darwin-x64"
-      sha256 "9cce5b9a57ac55fd1ddd7028fcfbfc4f4eaf0dcaabec8c2a510ba69294578293"
+      sha256 "af50f8ce7329ed56043106b21d4221d083f6f8addda078c183cec4c5f74c9d78"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/Tealstreet/cli/releases/download/v#{version}/tealstreet-linux-arm64"
-      sha256 "1a32ebac432e5c7844d5d9217b61eb0fc0200f4b880d29aff1c8390e5d03ab26"
+      sha256 "9b5ad5f85a6d19de112d0dedbae4d3d692e4d97ded486c817c4bfff06eb4623f"
     else
       url "https://github.com/Tealstreet/cli/releases/download/v#{version}/tealstreet-linux-x64"
-      sha256 "3d98d57bb79e85b54326d6f18805b1ef27dbeeb77287d928b83296bfb776de7a"
+      sha256 "b121c113d01050f14793945727af5847f10c1cb4237c7b2653c8b07562e79d72"
     end
   end
 
